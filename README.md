@@ -2,7 +2,7 @@
 
 # Hackware
 
-> A monthly meetup for electronics, hardware, wireless communication, robotics and iot lovers. Checkout our casual meetups on [Facebook](https://www.facebook.com/groups/hackware) and [Meetup.com](http://meetup.com/hackware).
+> A monthly meetup for electronics, hardware, wireless communication, robotics and iot lovers. Checkout our casual meetups on [Facebook](https://www.facebook.com/groups/hackware) and [Luma](http://lu.ma/hackware).
 
 ## Initial setup
 
@@ -44,7 +44,7 @@ The slides use [reveal.js](https://revealjs.com). The files it needs are committ
   - keep a lookout for new speakers
   - new speakers can be given 5 minutes for the first time and subsequently longer
 - 1 month: **Meetup agenda**
-  - create event pages in [meetup.com](https://www.meetup.com/Hackware/) and [facebook](https://www.facebook.com/groups/hackware/)
+  - create event pages in [luma](https://lu.ma/hackware/) and [facebook](https://www.facebook.com/groups/hackware/)
   - agenda includes the time and speaker names
   - add all speakers, organisers and venue hosts to the event page for editing rights
 - 2 weeks:
